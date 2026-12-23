@@ -1,0 +1,9 @@
+# Privacy
+
+*Last updated: December 23, 2026*
+
+**English.** Vacancy processes your photos only on your device. It does not upload photos, collect personal data, use analytics or show ads, and it has no accounts. Photos you choose are read only to create the images you ask for. Images you save are stored inside the app and, if you allow it, added to your photo library. The camera is used only while you take a photo. Purchases are handled by Apple; Vacancy only learns whether Pro is active. If your iPhone backs up to iCloud, Apple keeps that copy under your account. Deleting the app removes everything it stored; images added to your photo library stay there.
+
+**Português.** O Vacancy processa suas fotos só no seu aparelho. Ele não envia fotos, não coleta dados pessoais, não usa análises nem mostra anúncios, e não tem contas. As fotos que você escolhe são lidas só para criar as imagens que você pede. As imagens salvas ficam dentro do app e, se você permitir, vão para a sua fototeca. A câmera só é usada enquanto você tira uma foto. As compras são feitas pela Apple; o Vacancy só fica sabendo se o Pro está ativo. Se o seu iPhone faz backup no iCloud, a Apple guarda essa cópia na sua conta. Apagar o app remove tudo o que ele guardou; as imagens que foram para a fototeca continuam lá.
+
+**Español.** Vacancy procesa tus fotos solo en tu dispositivo. No sube fotos, no recopila datos personales, no usa analíticas ni muestra anuncios, y no tiene cuentas. Las fotos que eliges se leen solo para crear las imágenes que pides. Las imágenes guardadas quedan dentro de la app y, si lo permites, se añaden a tu fototeca. La cámara se usa solo mientras tomas una foto. Apple gestiona las compras; Vacancy solo sabe si Pro está activo. Si tu iPhone hace copias en iCloud, Apple guarda esa copia en tu cuenta. Al eliminar la app se elimina todo lo que guardó; las imágenes añadidas a tu fototeca permanecen allí.
